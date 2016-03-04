@@ -1,6 +1,6 @@
-The default BaseController provides the default data for your Model. You may wish to extend the Controller options to join more data or provide more complex results.
+The BaseController provides the data based on your Models defaults. You may wish to extend the Controller options to join more data or provide more complex results.
 
-My solution was to just access the helper functions used in the BaseController and adjust the results, then using the APIHelper I send back the correct response.
+My solution was to access the helper functions in the ControllerHelper then adjust the results. Using the APIHelper I send back the correct response.
 ~~~
 <?php
 
