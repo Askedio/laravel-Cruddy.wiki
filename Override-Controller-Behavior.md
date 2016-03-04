@@ -6,9 +6,6 @@ My solution was to access the helper functions in the ControllerHelper then adju
 
 namespace App\Http\Controllers;
 
-use Illuminate\Routing\Controller as Controller;
-use Illuminate\Http\Request;
-
 use Askedio\Laravel5ApiController\Helpers\ControllerHelper;
 use Askedio\Laravel5ApiController\Http\Controllers\BaseController;
 use Askedio\Laravel5ApiController\Helpers\ApiHelper;
