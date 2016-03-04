@@ -4,7 +4,7 @@ My solution was to access the helper functions in the ControllerHelper then adju
 ~~~
 <?php
 
-namespace App\Http\Controllers;
+namespace App\Http\Controllers\Api;
 
 use Askedio\Laravel5ApiController\Helpers\ControllerHelper;
 use Askedio\Laravel5ApiController\Http\Controllers\BaseController;
