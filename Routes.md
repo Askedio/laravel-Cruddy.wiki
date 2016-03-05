@@ -3,7 +3,7 @@ Routes are simple, just like the defaults
 ~~~
 Route::group(['prefix' => 'api', 'middleware' => ['web','api']], function()
 {
-  Route::resource('admin/user', 'App\Http\Controllers\Api\UserController');
+  Route::resource('admin/user', 'Api\UserController');
 });
 ~~~
 
