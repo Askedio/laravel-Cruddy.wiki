@@ -1,7 +1,9 @@
 include and field support
 
-http://localhost:8000/api/admin/user/47?include=profiles&fields[user]=name,id&fields[profiles]=id,phone
-
+~~~
+# GET
+/api/admin/user/47?include=profiles&fields[user]=name,id&fields[profiles]=id,phone
+~~~
 ~~~
 {
   "data": {
