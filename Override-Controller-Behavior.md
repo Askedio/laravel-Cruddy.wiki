@@ -27,7 +27,7 @@ class UserController extends BaseController
 
         return $_results
           ? ApiHelper::success($_results)
-          : ApiHelper::throwException(404);
+          : ApiHelper::error(404);
 
     }
 
