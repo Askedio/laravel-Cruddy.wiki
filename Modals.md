@@ -10,10 +10,9 @@ use Illuminate\Foundation\Auth\User as Authenticatable;
 
 class User extends Authenticatable
 {
-   
-     use \Spatie\Permission\Traits\HasRoles;
-     use \Askedio\Laravel5ApiController\Traits\ApiTrait;
-     use \Askedio\Laravel5ApiController\Traits\SearchableTrait;
+
+    use \Askedio\Laravel5ApiController\Traits\ApiTrait;
+    use \Askedio\Laravel5ApiController\Traits\SearchableTrait;
 
     /**
      * The attributes that are mass assignable.
@@ -33,29 +32,17 @@ class User extends Authenticatable
         'password', 'remember_token',
     ];
 
+    protected $primaryKey = 'id';
 
-
-    /**
-     * The attributes for validation
-     *
-     * @var array
-     */
     protected $rules = [
       'update' => [
+        'email' => 'email|unique:users,email',
       ],
       'create' => [
-            'name' => 'required|min:2',
+        'email' => 'email|required|unique:users,email',
       ],
     ];
 
-
-
-
-    /**
-     * Searchable rules.
-     *
-     * @var array
-     */
     protected $searchable = [
         'columns' => [
             'users.name' => 10,
@@ -63,6 +50,15 @@ class User extends Authenticatable
         ],
     ];
 
-}
+    public function transform(User $user) {
+        return [
+            'id' => $user->id,
+            'name' => $user->name,
+            'email' => $user->email,
+        ];
+    }
 
+
+
+}
 ~~~
