@@ -1,6 +1,9 @@
 The BaseController provides the data based on your Models defaults. You may wish to extend the Controller options to join more data or provide more complex results.
 
 My solution was to access the helper functions in the ControllerHelper then adjust the results. Using the APIHelper I send back the correct response.
+
+
+Example was for getting a relation, however, this is now done in the backend.
 ~~~
 <?php
 
