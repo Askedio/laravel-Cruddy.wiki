@@ -8,13 +8,14 @@ Extend to this packages BaseController and your API will be ready to rock-n-roll
 
 namespace App\Http\Controllers\Api;
 
-use Askedio\Laravel5ApiController\Helpers\ControllerHelper;
 use Askedio\Laravel5ApiController\Http\Controllers\BaseController;
-use Askedio\Laravel5ApiController\Helpers\ApiHelper;
 
 class UserController extends BaseController
 {
-    public $modal = '\App\User';
+    public $modal = \App\User::class;
+
+    /* Optional */
+    public $version = 'v1';
 
 }
 ~~~
