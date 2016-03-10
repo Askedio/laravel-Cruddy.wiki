@@ -19,7 +19,7 @@ class UserController extends BaseController
 
     public function show($id)
     {
-      $helper = new ControllerHelper(false, $this->modal);
+      $helper = new ControllerHelper($this->modal);
 
       $_user  =  $helper->show($id);
       $_roles =  $_user->roles()->get();
