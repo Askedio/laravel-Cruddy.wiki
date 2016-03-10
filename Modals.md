@@ -31,7 +31,7 @@ Add search rules defined from https://github.com/nicolaslopezj/searchable  [opti
 
 Add the $id_field  [optional]
 ~~~
-    protected $id_field = 'id';
+    protected $primaryKey = 'id';
 ~~~
 Transform data [optional]
 ~~~
