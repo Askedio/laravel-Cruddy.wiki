@@ -1,4 +1,4 @@
-### Modal, ie: app\User.php
+### Model, ie: app\User.php
 Add the Traits
 ~~~
 class User extends Authenticatable
