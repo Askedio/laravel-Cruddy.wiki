@@ -29,7 +29,7 @@ Add search rules defined from https://github.com/nicolaslopezj/searchable  [opti
     ];
 ~~~
 
-Add the $id_field  [optional]
+Add the $primaryKey [optional]
 ~~~
     protected $primaryKey = 'id';
 ~~~
