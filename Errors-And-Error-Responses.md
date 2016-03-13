@@ -1,12 +1,14 @@
-I am still working on exception handling, so some of these will be removed, but this is what you can access along with laravel/symphony exceptions
-
+Exceptions thrown on your api routes will be generated from the ApiException class. You can access it with these built in exceptions:
 ~~~
-Askedio\Laravel5ApiController\Exceptions\InternalServerErrorException
 Askedio\Laravel5ApiController\Exceptions\InvalidAttributeException
-Askedio\Laravel5ApiController\Exceptions\ForbiddenException
 Askedio\Laravel5ApiController\Exceptions\BadRequestException
 Askedio\Laravel5ApiController\Exceptions\UnsupportedMediaTypeException
-Askedio\Laravel5ApiController\Exceptions\PreconditionFailedException
-Askedio\Laravel5ApiController\Exceptions\NotFoundException
 Askedio\Laravel5ApiController\Exceptions\NotAcceptableException
 ~~~
+
+Throw an exception.
+~~~
+$exception = new BadRequestException('invalid_include');
+throw $exception->withDetails(...);
+~~~
+
