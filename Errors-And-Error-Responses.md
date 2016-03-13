@@ -1,4 +1,10 @@
-Exceptions thrown on your api routes will be generated from the ApiException class. You can access it with these built in exceptions:
+Exceptions thrown on the api routes will be generated from the ApiException class. 
+
+Any exception thrown will be rendered into the jsonapi response.
+
+If debugging is enabled and the exception is not thrown from the ApiException class then it will be rendered from the original Exception.
+
+The following ApiExceptions are available:
 ~~~
 Askedio\Laravel5ApiController\Exceptions\InvalidAttributeException
 Askedio\Laravel5ApiController\Exceptions\BadRequestException
