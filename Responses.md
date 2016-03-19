@@ -1,1 +1,0 @@
-Responses are now json api spec, or close to it, new documentation will come soon.
