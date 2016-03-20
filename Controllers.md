@@ -1,8 +1,9 @@
-You will need a controller for your API. I recommend App\Http\Controllers\Api
+Create a controller for every Model you want full CRUD access to. If you are just using a Model for relations you can use the include feature to avoid having to make a controller for those models.
 
-We're using the User model for our example so define the $modal as \App\User, or whatever model you are using.
+`$model` is the base Model for this controller, in our case we want CRUD on the users table.
 
-Extend to this packages BaseController and your API will be ready to rock-n-roll.
+`$version` is an optional variable to allow version control.
+
 ~~~
 <?php
 
@@ -23,3 +24,5 @@ class UserController extends BaseController
 
 }
 ~~~
+
+The `ControllerTrait` will automatically enable all of the API resource functions, this will automatically generate results based upon your Model configuration.
