@@ -1,3 +1,6 @@
+I use Models to define almost every aspect of the API. The idea is to enable the API on existing models, so use the ones you've already created - I'll use the default User one for example.
+
+
 ### Model, ie: app\User.php
 Add the Traits
 ~~~
@@ -52,8 +55,8 @@ class User extends Authenticatable
 ~~~
 
 
-
-
+<br />
+<br />
 
 # Complete Example
 ~~~
