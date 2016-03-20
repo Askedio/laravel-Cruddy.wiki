@@ -21,6 +21,6 @@ Supported:
 The json api spec requires you to validate Accept and Content-type. This check is disabled by default, to help aid with new setup. I suggest enabling it and using Postman to do your querys (I provide a postman dump).
 
 
-You can force Accept and Content-type matching by adding the following to your .env
+#### You can force Accept and Content-type matching by adding the following to your .env
 ~~~
 JSONAPI_STRICT=true
