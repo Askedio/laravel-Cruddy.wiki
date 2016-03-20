@@ -1,4 +1,4 @@
-Since I am using resource routes your route file will be really tidy. Group your api routes with a prefix (or not) and add the api (and web/auth/throttle) middleware.
+Since I am using resource routes your route file will be really tidy. Group your api routes with a prefix (or not) and add the api (and web|auth|throttle) middleware.
 
 ~~~
 Route::group(['prefix' => 'api', 'middleware' => ['web','api']], function()
