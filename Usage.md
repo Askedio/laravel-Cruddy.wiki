@@ -1,5 +1,5 @@
 
-##### POST [/]
+# POST [/]
 * accepts: 'fillable' data in your Model
 * validation failure: Returns 403
 * failure: Returns 500
@@ -20,11 +20,11 @@ Accept: application/vnd.api+json
 }
 ~~~
 
-##### GET [/id|/]
+# GET [/id|/]
 * failure: Returns 404
 
 
-##### PATCH [/id]
+# PATCH [/id]
 * accepts: 'fillable' data in your Model.
 * failure: Returns 500
 ~~~
@@ -42,5 +42,5 @@ Accept: application/vnd.api+json
 }
 ~~~
 
-##### DELETE [/id]
+# DELETE [/id]
 * failure: Returns 500
