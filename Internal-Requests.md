@@ -1,4 +1,6 @@
 Here is an example on how-to fetch the index results and return them - in between you could do something with them.
+
+### Example
 ~~~
   Route::get('/direct', function () {
 
@@ -16,7 +18,10 @@ Here is an example on how-to fetch the index results and return them - in betwee
   });
 ~~~
 
+<br/>
+<br/>
 
+### Details
 Create a new ApiController to help generate the data for us, this enables some of the features available in the API but is not required. 
 ~~~
       $apiController = new \Askedio\Laravel5ApiController\Helpers\ApiController(new \App\User());
