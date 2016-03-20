@@ -1,8 +1,7 @@
 I use Models to define almost every aspect of the API. The idea is to enable the API on existing models, so use the ones you've already created - I'll use the default User one for example.
 
 
-### Model, ie: app\User.php
-Add the Traits
+### [required] Add the Traits
 ~~~
 class User extends Authenticatable
 {
@@ -11,7 +10,8 @@ class User extends Authenticatable
     use \Askedio\Laravel5ApiController\Traits\SearchableTrait;
     ...
 ~~~
-[optional] Add the validation rules
+
+### [optional] Add the validation rules
 ~~~
     protected $rules = [
       'update' => [
@@ -22,7 +22,8 @@ class User extends Authenticatable
       ],
     ];
 ~~~
-[optional] Add search rules defined from https://github.com/nicolaslopezj/searchable
+
+### [optional] Add search rules defined from https://github.com/nicolaslopezj/searchable
 ~~~
     protected $searchable = [
         'columns' => [
@@ -32,12 +33,12 @@ class User extends Authenticatable
     ];
 ~~~
 
-[optional] Add the $primaryKey
+### [optional] Add the $primaryKey
 ~~~
     protected $primaryKey = 'id';
 ~~~
 
-[optional] Transform data
+### [optional] Transform data
 ~~~
     public function transform(User $user) {
         return [
@@ -47,7 +48,7 @@ class User extends Authenticatable
     }
 ~~~
 
-[optional] Relations are enabled with the ?include=table url variable.
+### [optional] Relations are enabled with the ?include=table url variable.
 ~~~
     protected $includes = [
         \Askedio\Tests\App\Profiles::class,
