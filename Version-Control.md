@@ -1,7 +1,7 @@
 Version is controlled by the Accept header and the $version variable defined in your controller.
 
 ~~~
-Accept: application/vnd.api.v1+json'
+Accept: application/vnd.api.v1+json
 ~~~
 
 ~~~
@@ -29,6 +29,6 @@ Then use your route to send people via version
 
 ~~~
 Route::group(['prefix' => 'api/v1', 'middleware' => ['api', 'jsonapi']], function() {
-  Route::resource('admin/user', 'Api\UserController');
+  Route::resource('user', 'Api\UserController');
 });
 ~~~
