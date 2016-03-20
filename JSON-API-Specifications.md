@@ -12,3 +12,9 @@ Supported:
 
 ## Not Supported:
 * PUT: Use PATCH instead.
+
+
+## Strict Mode
+You can force Accept and Content-type matching by adding the following to your .env
+~~~
+JSONAPI_STRICT=true
