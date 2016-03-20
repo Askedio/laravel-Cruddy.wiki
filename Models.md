@@ -19,7 +19,7 @@ class User extends Authenticatable
       ],
     ];
 ~~~
-[optional] Add search rules defined from https://github.com/nicolaslopezj/searchable  [optional]
+[optional] Add search rules defined from https://github.com/nicolaslopezj/searchable
 ~~~
     protected $searchable = [
         'columns' => [
@@ -29,12 +29,12 @@ class User extends Authenticatable
     ];
 ~~~
 
-[optional] Add the $primaryKey [optional]
+[optional] Add the $primaryKey
 ~~~
     protected $primaryKey = 'id';
 ~~~
 
-[optional] Transform data [optional]
+[optional] Transform data
 ~~~
     public function transform(User $user) {
         return [
@@ -45,7 +45,7 @@ class User extends Authenticatable
 ~~~
 
 #### Relations
-Relations can be added as normal, the modal name will be used as the 'include' value.
+[optional] Relations can be added as normal, the modal name will be used as the 'include' value.
 ~~~
     protected $includes = [
         \Askedio\Tests\App\Profiles::class,
@@ -69,26 +69,16 @@ class User extends Authenticatable
 
     use \Askedio\Laravel5ApiController\Traits\ApiTrait;
     use \Askedio\Laravel5ApiController\Traits\SearchableTrait;
+ 
+    protected $primaryKey = 'id';
 
-    /**
-     * The attributes that are mass assignable.
-     *
-     * @var array
-     */
     protected $fillable = [
         'name', 'email', 'password',
     ];
 
-    /**
-     * The attributes excluded from the model's JSON form.
-     *
-     * @var array
-     */
     protected $hidden = [
         'password', 'remember_token',
     ];
-
-    protected $primaryKey = 'id';
 
     protected $rules = [
       'update' => [
@@ -114,7 +104,8 @@ class User extends Authenticatable
         ];
     }
 
-
+    protected $includes = [
+    ];
 
 }
 ~~~
