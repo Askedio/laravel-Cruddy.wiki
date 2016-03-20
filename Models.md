@@ -44,8 +44,7 @@ class User extends Authenticatable
     }
 ~~~
 
-#### Relations
-[optional] Relations can be added as normal, the modal name will be used as the 'include' value.
+[optional] Relations are enabled with the ?include=table url variable.
 ~~~
     protected $includes = [
         \Askedio\Tests\App\Profiles::class,
