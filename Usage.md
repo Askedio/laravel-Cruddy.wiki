@@ -23,6 +23,27 @@ Accept: application/vnd.api+json
 # GET [/id|/]
 * failure: Returns 404
 
+~~~
+{
+  "data": {
+    "type": "users",
+    "id": 58,
+    "attributes": {
+      "id": 58,
+      "name": "Blue Hamster",
+      "email": "ioio@asd.com"
+    }
+  },
+  "links": {
+    "self": "http://localhost:8000/api/admin/user/58"
+  },
+  "jsonapi": {
+    "version": "1.0",
+    "self": "v1"
+  }
+}
+~~~
+
 
 # PATCH [/id]
 * accepts: 'fillable' data in your Model.
@@ -49,9 +70,29 @@ Accept: application/vnd.api+json
 DELETE /api/user/1
 ~~~
 
+I return the GET data after the delete since No Content exceptions forced html content type.
 ~~~
 HTTP/1.1 200 OK
 Content-Type: application/vnd.api+json
+
+{
+  "data": {
+    "type": "users",
+    "id": 59,
+    "attributes": {
+      "id": 59,
+      "name": "Ember Hamster kpok",
+      "email": ""
+    }
+  },
+  "links": {
+    "self": "http://localhost:8000/api/admin/user/59"
+  },
+  "jsonapi": {
+    "version": "1.0",
+    "self": "v1"
+  }
+}
 ~~~
 
 
