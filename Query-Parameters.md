@@ -7,7 +7,7 @@ fields:         [array=comma delim list] ie: fields[profile]=id,name
 
 # Lists
 page[number]:    [int]
-page[limit]:     [int]
+page[size]:      [int]
 sort:            [-]field
 search:          [string]
 ~~~
