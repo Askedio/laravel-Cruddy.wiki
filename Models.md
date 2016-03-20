@@ -8,7 +8,7 @@ class User extends Authenticatable
     use \Askedio\Laravel5ApiController\Traits\SearchableTrait;
     ...
 ~~~
-Add the validation rules [optional]
+[optional] Add the validation rules
 ~~~
     protected $rules = [
       'update' => [
@@ -19,7 +19,7 @@ Add the validation rules [optional]
       ],
     ];
 ~~~
-Add search rules defined from https://github.com/nicolaslopezj/searchable  [optional]
+[optional] Add search rules defined from https://github.com/nicolaslopezj/searchable  [optional]
 ~~~
     protected $searchable = [
         'columns' => [
@@ -29,11 +29,12 @@ Add search rules defined from https://github.com/nicolaslopezj/searchable  [opti
     ];
 ~~~
 
-Add the $primaryKey [optional]
+[optional] Add the $primaryKey [optional]
 ~~~
     protected $primaryKey = 'id';
 ~~~
-Transform data [optional]
+
+[optional] Transform data [optional]
 ~~~
     public function transform(User $user) {
         return [
@@ -42,18 +43,15 @@ Transform data [optional]
         ];
     }
 ~~~
+
 #### Relations
 Relations can be added as normal, the modal name will be used as the 'include' value.
-
-## Controller, ie: app\Http\Controllers\Api\UserController.php
 ~~~
-   use Askedio\Laravel5ApiController\Http\Controllers\BaseController;
-
-   class UserController extends BaseController
-   {
-       public $modal = \App\User::class;
-   }
+    protected $includes = [
+        \Askedio\Tests\App\Profiles::class,
+    ];
 ~~~
+
 
 
 
