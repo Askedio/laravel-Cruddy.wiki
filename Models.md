@@ -6,7 +6,7 @@ I use Models to define almost every aspect of the API. The idea is to enable the
 class User extends Authenticatable
 {
    
-    use \Askedio\Laravel5ApiController\Traits\ApiTrait;
+    use \Askedio\Laravel5ApiController\Traits\ModelTrait;
     use \Askedio\Laravel5ApiController\Traits\SearchableTrait;
     ...
 ~~~
