@@ -23,7 +23,7 @@ class User extends Authenticatable
     ];
 ~~~
 
-#### [optional] Add search rules defined from https://github.com/nicolaslopezj/searchable
+#### [optional] Add search rules defined from https://github.com/jarektkaczyk/eloquence/wiki/Builder-searchable-and-more
 ~~~
     protected $searchable = [
         'columns' => [
