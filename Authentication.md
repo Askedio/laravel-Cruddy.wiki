@@ -8,6 +8,8 @@ Route::group(['prefix' => 'api', 'middleware' => ['api', 'jsonapi', 'jsonapi.aut
 
 # Controller
 Adding `public $auth = true;` to your controller will enable the resources to be rendered from app()->user()->table() where table is the name of your models table. Your User Model will need to have the relations setup, hasMany and BelongsToMany have been tested.
+
+All available features, search, includes, etc, are based on the User Model.
 ~~~
 <?php
 
@@ -27,7 +29,7 @@ class ProfileController extends Controller
     public $auth = true;
 }
 ~~~
-Model
+User Model
 ~~~
     public function profiles()
     {
