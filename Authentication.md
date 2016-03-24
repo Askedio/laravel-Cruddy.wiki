@@ -9,7 +9,7 @@ Route::group(['prefix' => 'api', 'middleware' => ['api', 'jsonapi', 'jsonapi.aut
 # Controller
 Adding `public $auth = true;` to your controller will enable the resources to be rendered from app()->user()->table() where table is the name of your models table. Your User Model will need to have the relations setup, hasMany and BelongsToMany have been tested.
 
-All available features, search, includes, etc, are based on the User Model.
+The relations are required in the User Model. Search and other features are controlled on the Profile model.
 ~~~
 <?php
 
@@ -29,14 +29,14 @@ class ProfileController extends Controller
     public $auth = true;
 }
 ~~~
-User Model
+# User Model
 ~~~
     public function profiles()
     {
         return $this->hasMany('Askedio\Tests\App\Profiles');
     }
 ~~~
-Routes
+# Routes
 ~~~
 Route::group(['prefix' => 'api/me', 'middleware' => ['api', 'jsonapi', 'jsonapi.auth.basic']], function () {
     Route::resource('profile', 'Askedio\Tests\App\Http\Controllers\ProfileController');
